@@ -4,8 +4,11 @@ Se basant sur les données de 800 patients fictifs, ce projet construit un modè
 
 ## Pourquoi ce projet ?
 En consultation médicale, on cherche souvent à définir la stratégie thérapeutique selon plusieurs considérations, dont le risque cardiovasculaire dans le temps. 
+
 Aujourd'hui, on estime ce risque en se basant sur des scores issues de formules mathématiques calibrées, qui pondèrent des facteurs de risque classiques dont l'impact a été démontré par de vastes études épidémiologiques.
-Bien que leur utilité soit reconnue, ces scores restent limités par leur modélisation linéaire, peinant à capturer les interactions complexes entre variables biologiques et environnementales
+
+Bien que leur utilité soit reconnue, ces scores restent limités par leur modélisation linéaire, peinant à capturer les interactions complexes entre variables biologiques et environnementales.
+
 Par ML, on peut estimer le risque individuel d'un patient en combinant ces variables. Avant d'appliquer ces méthodes à de vraies bases de données, il est précieux de s'entraîner sur des données simulées.
 
 ## La démarche suivie
